@@ -19,13 +19,20 @@ Or manually:
 
 ```shell
 k config get-contexts
+
+CURRENT   NAME          CLUSTER       AUTHINFO      NAMESPACE
+          default       default       default       
+*         kind-k8s-c1   kind-k8s-c1   kind-k8s-c1   
+          kind-k8s-c2   kind-k8s-c2   kind-k8s-c2   
+          kind-k8s-c4   kind-k8s-c4   kind-k8s-c4   
+          kind-k8s-c5   kind-k8s-c5   kind-k8s-c5
 ```
 
 ### Write a command to display the current context using kubectl
 
 ```shell
 kubectl config current-context
-docker-desktop
+kind-k8s-c1
 ```
 
 ```shell
@@ -39,13 +46,13 @@ docker-desktop
 
 ```shell
 cat ~/.kube/config | grep current | sed -e "s/current-context: //"
-docker-desktop
+kind-k8s-c1
 ```
 
 ```shell
 echo 'cat ~/.kube/config | grep current | sed -e "s/current-context: //"' > context_default_no_kubectl.sh
 chmod u+x context_default_no_kubectl.sh
 ./context_default_no_kubectl.sh
-docker-desktop
+kind-k8s-c1
 ```
 </details>
