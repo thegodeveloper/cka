@@ -25,7 +25,7 @@ o3db-0   1/1     Running   0          2m52s
 o3db-1   1/1     Running   0          2m47s
 ```
 
-#### Identify if they are managed by a statefulset
+#### Identify if they are managed
 
 ```shell
 k get deploy,sts,ds -n project-c13 | grep o3db
