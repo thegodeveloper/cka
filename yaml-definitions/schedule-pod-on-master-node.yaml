@@ -16,3 +16,4 @@ spec:
     node-role.kubernetes.io/control-plane: ""
   dnsPolicy: ClusterFirst
   restartPolicy: Always
+status: {}
